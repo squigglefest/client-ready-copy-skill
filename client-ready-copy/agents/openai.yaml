@@ -1,0 +1,7 @@
+interface:
+  display_name: "Client Ready Copy"
+  short_description: "Polish client-facing copy and formatting"
+  default_prompt: "Use $client-ready-copy to polish this client-facing text while preserving meaning and removing formatting artifacts."
+
+policy:
+  allow_implicit_invocation: true
